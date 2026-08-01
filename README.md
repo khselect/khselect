@@ -1,4 +1,4 @@
-<h1 align="center">안녕하세요 👋 철도 × 신뢰성 공학 × 온프레미스 AI</h1>
+<h1 align="center">👋 철도 × 신뢰성 공학 × 온프레미스 AI</h1>
 
 <p align="center">
   <b>철도 안전필수 시스템에 신뢰성 공학(RAMS)과 온프레미스 AI를 결합합니다.</b><br>
