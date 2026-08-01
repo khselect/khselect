@@ -51,15 +51,6 @@
 
 ---
 
-### 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khselect&show_icons=true&hide_border=true&title_color=2F6FAF&icon_color=2F6FAF" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khselect&layout=compact&hide_border=true&title_color=2F6FAF" height="150">
-</p>
-
----
-
 <p align="center">
   <b>철도·인프라 도메인의 AI 적용에 대해 이야기 나누고 싶습니다.</b><br>
   🏠 <a href="https://sielain.com">sielain.com</a> &nbsp;·&nbsp; ✍️ <a href="https://blog.naver.com/sielain">blog.naver.com/sielain</a>
