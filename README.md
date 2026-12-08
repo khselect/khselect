@@ -2,7 +2,6 @@
 
 <p align="center">
   <b>철도 안전필수 시스템에 신뢰성 공학(RAMS)과 온프레미스 AI를 결합합니다.</b><br>
-  인천교통공사 
 </p>
 
 <p align="center">
